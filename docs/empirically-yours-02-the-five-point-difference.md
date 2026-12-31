@@ -50,9 +50,11 @@ The gap got smaller. It didn't disappear.
 
 After adjustment, adults living with an adult child were about **5 percentage points** less likely to be able to cover it.
 
-Then we tried changing things. We dropped 161 records where two household measures disagreed, lowered the age cutoff to 45, then included all adults. The estimate barely moved.
+Then we tried changing things. We dropped 161 records where two household measures disagreed, lowered the age cutoff to 45, included all adults, and swapped in the survey's other income measure.
 
-The income measure was the exception. Swapping in the survey's other income measure moved the gap from 5.1 to 7.8 points. The two measures differ in concept, collection, and detail, so we can't say which one moved it. The result held either way. Its size depended on how we measured income.
+Dropping those records or lowering the cutoff to 45 barely moved the needle. But two changes made the gap larger than we thought: including all adults (7.2 points) and using the survey's other income measure (7.8 points). The direction was the same every time. Unfortunately, the size wasn't.
+
+The two income measures differ in concept, collection, and detail, so we can't say which of those differences moved it.
 
 So we had our result.
 
