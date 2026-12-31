@@ -40,7 +40,7 @@ Every consequential choice in this project, the alternative that was available, 
 
 ---
 
-## 4. Which income measure — **pre-specified as S1, and the one that moved**
+## 4. Which income measure — **pre-specified as S1, and the one that moved most**
 
 **Chose:** I40, income received by the respondent and spouse or partner, asked inside the SHED interview, 15 brackets.
 
