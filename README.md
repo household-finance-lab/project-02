@@ -64,7 +64,7 @@ python code/03_predict.py   # repeated cross-validation                    (~10 
 - **Lena Gan, PhD, CFP®, CIMA®**: research design, Stata inference, interpretation
 - **Sara Kay** ([sarakay.me](https://sarakay.me)): prediction layer (Python), reproducibility
 
-Analysis was assisted by Claude (Anthropic). All code was run, and all results verified, by the authors.
+AI tools assisted with the analysis. The research questions, design, interpretation and decisions are the authors' own. The authors ran all code and verified all results.
 
 ## Tell us we're wrong
 
