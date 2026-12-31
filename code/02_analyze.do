@@ -32,7 +32,7 @@ set more off
 global REPO    "`c(pwd)'"
 global OUT     "$REPO/data"
 global LOGS    "$REPO/logs"
-global RESULTS "$REPO/results"
+global RESULTS "$REPO/output"
 
 capture confirm file "$REPO/code/02_analyze.do"
 if _rc {
