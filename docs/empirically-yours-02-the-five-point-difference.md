@@ -10,7 +10,7 @@ At 50, you might expect to be past the financially fragile years.
 
 But what if your adult child still lives at home?
 
-We found that it tells us something.
+On average, adults 50 and older with an adult child at home were about 5 percentage points less likely to be able to cover a $2,000 emergency than otherwise similar adults.
 
 Then Sara asked a different question, and we had to work out how both answers could be right.
 
@@ -50,9 +50,11 @@ The gap got smaller. It didn't disappear.
 
 After adjustment, adults living with an adult child were about **5 percentage points** less likely to be able to cover it.
 
-Then we tried changing things. We dropped 161 records where two household measures disagreed, lowered the age cutoff to 45, then included all adults. The estimate barely moved.
+Then we tried changing things. We dropped 161 records where two household measures disagreed, lowered the age cutoff to 45, included all adults, and swapped in the survey's other income measure.
 
-The income measure was the exception. Swapping in the survey's other income measure moved the gap from 5.1 to 7.8 points. The two measures differ in concept, collection, and detail, so we can't say which one moved it. The result held either way. Its size depended on how we measured income.
+Dropping those records or lowering the cutoff to 45 barely moved the needle. But two changes made the gap larger than we thought: including all adults (7.2 points) and using the survey's other income measure (7.8 points). The direction was the same every time. The size wasn't.
+
+The two income measures differ in concept, collection, and detail, so we can't say which of those differences moved it.
 
 So we had our result.
 
@@ -93,6 +95,10 @@ We don't know why.
 
 Another adult may draw on shared resources. Parents with fewer resources may be more likely to have a child living with them. Or the child may be contributing money rather than costing it.
 
+Families live together for different reasons, too. Earlier research found that Black and Hispanic parents were more likely than White parents to live with an adult child (Caputo & Cagney, 2023). We adjusted for race and ethnicity. We didn't test whether the gap differs from one group to another.
+
+Some of what we adjusted for may also be a result of living together. A parent might work longer, move, or keep a bigger home because an adult child is there. So the 5-point gap describes the difference after those adjustments. It can't be read as a minimum or a maximum.
+
 The survey sees who lives together. It doesn't see the money moving between them. That's why we call this adult-child coresidence, not "supporting an adult child."
 
 And because the data capture one moment, none of this shows that a child moving home *causes* a parent's savings to fall.
@@ -119,4 +125,4 @@ A difference can be clear in the group and barely useful for predicting the pers
 
 ---
 
-*Observational analysis of 2025 SHED data with a documented analysis plan. Not peer reviewed. Primary sample: 6,962 adults age 50 and older. Adjusted association: −5.11 percentage points (95% CI −7.49 to −2.73). Prediction: repeated five-fold cross-validation, five repeats; weighted AUC .8414 without coresidence and .8425 with it. Cross-sectional data cannot establish causality or identify transfers within households.*
+*Observational analysis of 2025 SHED data with a documented analysis plan. Not peer reviewed. Primary sample: 6,962 adults age 50 and older. Adjusted association: −5.11 percentage points (95% CI −7.49 to −2.73). Across sensitivity checks: −5.01 to −7.82. Prediction: repeated five-fold cross-validation, five repeats; weighted AUC .8414 without coresidence and .8425 with it. Cross-sectional data cannot establish causality or identify transfers within households.*
